@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fr-CH">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>passpain.ch | Petit-dejeuner entreprise en Suisse romande</title>
+    <meta
+      name="description"
+      content="Offres petit-dejeuner et pauses d'equipe pour entreprises en Suisse romande. Livraison artisanale fiable, commandes simples, formules adaptees a vos besoins."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script defer src="./assets/config.js"></script>
+    <script defer src="./assets/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a href="#" class="logo">
+          <span class="logo__icon">PP</span>
+          <span class="logo__text">passpain.ch</span>
+        </a>
+        <nav class="nav">
+          <a href="#offres">Formules</a>
+          <a href="#fonctionnement">Fonctionnement</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact" class="btn btn--small">Demander un devis</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__grid">
+          <div>
+            <p class="kicker" id="hero-kicker">Petit-dejeuner entreprise en Suisse romande</p>
+            <h1 id="hero-title">Offrez a vos equipes une pause qui donne envie de venir au bureau.</h1>
+            <p class="hero__lead" id="hero-subtitle">
+              passpain.ch livre des paniers artisanaux pour vos matins d'equipe, reunions et
+              evenements internes. Une seule commande, une livraison fiable, des produits qui
+              plaisent vraiment.
+            </p>
+            <div class="hero__actions">
+              <a href="#contact" class="btn">Recevoir une proposition</a>
+              <a href="#offres" class="btn btn--ghost">Voir les formules</a>
+            </div>
+          </div>
+          <aside class="card card--highlight">
+            <p class="card__label">Ce que vous gagnez</p>
+            <ul id="hero-highlights">
+              <li>Moins de charge admin pour vos equipes internes.</li>
+              <li>Des livraisons ponctuelles sur votre site.</li>
+              <li>Une qualite artisanale qui valorise votre culture d'entreprise.</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="resultats">
+        <div class="container">
+          <div class="section__head">
+            <p class="kicker">Pourquoi passpain</p>
+            <h2>Un service pense pour les RH, Office Managers et Directions</h2>
+          </div>
+          <div class="stats" id="market-stats"></div>
+          <div class="split">
+            <article class="card">
+              <h3>Vos enjeux quotidiens</h3>
+              <p id="problem-text">
+                Organiser des moments d'equipe prend du temps: comparer des offres, verifier les
+                allergies, relancer les fournisseurs, gerer les imprevus le matin.
+              </p>
+            </article>
+            <article class="card card--accent">
+              <h3>Notre reponse</h3>
+              <p id="solution-text">
+                Vous choisissez votre formule, vos contraintes et votre frequence. passpain gere
+                la coordination artisan, la logistique et la regularite des livraisons.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--muted" id="offres">
+        <div class="container">
+          <div class="section__head">
+            <p class="kicker">Formules</p>
+            <h2>Des offres claires selon votre usage</h2>
+          </div>
+          <div class="cards" id="offers-list"></div>
+        </div>
+      </section>
+
+      <section class="section" id="fonctionnement">
+        <div class="container">
+          <div class="section__head">
+            <p class="kicker">Fonctionnement</p>
+            <h2>Simple a mettre en place, fiable dans la duree</h2>
+          </div>
+          <div class="features" id="features-list"></div>
+        </div>
+      </section>
+
+      <section class="section section--muted" id="temoignages">
+        <div class="container">
+          <div class="section__head">
+            <p class="kicker">Retours clients</p>
+            <h2>Des entreprises qui veulent une pause de qualite sans complexite</h2>
+          </div>
+          <div class="cards" id="testimonials-list"></div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section__head">
+            <p class="kicker">FAQ</p>
+            <h2>Questions frequentes des entreprises</h2>
+          </div>
+          <div class="features" id="faq-list"></div>
+        </div>
+      </section>
+
+      <section class="section section--dark" id="contact">
+        <div class="container cta">
+          <div>
+            <p class="kicker kicker--light">Demande rapide</p>
+            <h2>Recevez une proposition adaptee a votre entreprise sous 24h</h2>
+            <p>
+              Donnez-nous votre taille d'equipe, vos jours preferes et votre zone. Nous vous
+              envoyons une recommandation de formule et un prix indicatif.
+            </p>
+          </div>
+          <form class="card cta__form" action="mailto:hello@passpain.ch" method="post" enctype="text/plain">
+            <label>
+              Entreprise
+              <input type="text" name="entreprise" placeholder="Nom de votre entreprise" required />
+            </label>
+            <label>
+              Taille d'equipe
+              <input type="text" name="taille" placeholder="Ex: 35 personnes" required />
+            </label>
+            <label>
+              Frequence souhaitee
+              <input type="text" name="frequence" placeholder="Ex: 1x/semaine" required />
+            </label>
+            <label>
+              Zone de livraison
+              <input type="text" name="zone" placeholder="Lausanne, Geneve, Nyon..." required />
+            </label>
+            <button type="submit" class="btn">Recevoir mon devis</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>passpain.ch | Service petit-dejeuner entreprise | 2026</p>
+        <p class="footer__meta">Contenus geres avec Sanity, site statique compatible FTP</p>
+      </div>
+    </footer>
+  </body>
+</html>
